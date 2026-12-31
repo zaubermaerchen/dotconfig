@@ -1,6 +1,41 @@
-*.local
+# Deny unlisted files in ~/.config.
+*
 
-cagent/
-configstore/
-.copilot/config.json
-.copilot/logs/
+# Allow only tracked configuration directories and files.
+!/gh/
+!/ghostty/
+!/git/
+!/lazygit/
+!/mise/
+!/npm/
+!/nvim/
+!/nvim/colors/
+!/opencode/
+!/sheldon/
+!/zellij/
+!/zsh-abbr/
+!/zsh/
+!/.gitignore
+!/README.md
+!/gh/.gitignore
+!/gh/config.yml
+!/ghostty/config
+!/git/config
+!/git/ignore
+!/lazygit/config.yml
+!/mise/config.toml
+!/npm/npmrc
+!/nvim/.gitignore
+!/nvim/colors/iceberg.vim
+!/nvim/init.lua
+!/opencode/opencode.json
+!/sheldon/plugins.toml
+!/starship.toml
+!/zellij/config.kdl
+!/zsh-abbr/user-abbreviations
+!/zsh/.gitignore
+!/zsh/.zshenv
+!/zsh/.zshrc
+
+# Keep machine-local overrides private.
+*.local
