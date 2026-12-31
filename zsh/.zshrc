@@ -4,6 +4,11 @@ path=(
 )
 typeset -gU path
 
+# macOS /etc/zshrc sets history defaults before this file is loaded.
+HISTFILE="$XDG_STATE_HOME/zsh/history"
+HISTSIZE=100000
+SAVEHIST=100000
+
 # Migrate existing history without overwriting a new history file.
 if mkdir -p -- "${HISTFILE:h}"; then
     if [[ "$HISTFILE" == "$XDG_STATE_HOME/zsh/history" && ! -e "$HISTFILE" && -f "$XDG_CONFIG_HOME/zsh/.zsh_history" ]]; then

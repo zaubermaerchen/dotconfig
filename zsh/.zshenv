@@ -15,10 +15,6 @@ else
     export EDITOR=vim
 fi
 
-export HISTFILE="$XDG_STATE_HOME/zsh/history"
-export HISTSIZE=100000
-export SAVEHIST=100000
-
 # Node
 export NPM_CONFIG_USERCONFIG="$XDG_CONFIG_HOME/npm/npmrc"
 export NPM_CONFIG_PROGRESS=false
