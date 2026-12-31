@@ -24,7 +24,7 @@ github = "zsh-users/zsh-completions"
 
 # Initialize completion after zsh-completions and before interactive plugins.
 [plugins.compinit]
-inline = 'compinit'
+inline = 'dotconfig-compinit'
 
 [plugins.zsh-autosuggestions]
 github = 'zsh-users/zsh-autosuggestions'
