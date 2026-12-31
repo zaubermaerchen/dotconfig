@@ -16,12 +16,4 @@ type starship &> /dev/null && eval "$(starship init zsh)"
 type zoxide &> /dev/null && eval "$(zoxide init zsh)"
 type mise &> /dev/null && eval "$(mise activate zsh)"
 
-function sk-select-history() {
-    BUFFER=$(history -n -r 1 | sk --query "$LBUFFER")
-    CURSOR=$#BUFFER
-    zle reset-prompt
-}
-zle -N sk-select-history
-bindkey '^h' sk-select-history
-
 [ -f "$XDG_CONFIG_HOME/zsh/.zshrc.local" ] && source "$XDG_CONFIG_HOME/zsh/.zshrc.local"
