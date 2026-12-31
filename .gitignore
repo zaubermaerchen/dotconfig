@@ -10,7 +10,6 @@
 !/npm/
 !/nvim/
 !/nvim/colors/
-!/opencode/
 !/sheldon/
 !/zellij/
 !/zsh-abbr/
@@ -28,7 +27,6 @@
 !/nvim/.gitignore
 !/nvim/colors/iceberg.vim
 !/nvim/init.lua
-!/opencode/opencode.json
 !/sheldon/plugins.toml
 !/starship.toml
 !/zellij/config.kdl
