@@ -36,3 +36,5 @@ cask "claude-code"
 cask "codex"
 cask "docker/tap/sbx", trusted: true
 cask "ghostty"
+cask "font-moralerspace"
+cask "font-moralerspace-hw"

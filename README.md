@@ -31,13 +31,13 @@
    ```
 
    Review the mise configuration before trusting it if prompted. Restart the shell after installation.
-6. Install the Ghostty font as described below, and configure authentication, SSH keys and machine-local overrides separately.
+6. Verify that the Ghostty font installed by Homebrew is available, and configure authentication, SSH keys and machine-local overrides separately.
 
 The Brewfile is the source of truth for Homebrew package and trust declarations; generated Homebrew state is not tracked. Language runtimes are managed by mise, not Homebrew Bundle. No bootstrap script is required.
 
 ## Ghostty
 
-Install [Moralerspace](https://github.com/yuru7/moralerspace) and ensure the `Moralerspace Argon HW` font family is available before using `ghostty/config`. The configured font size is 14.
+The Brewfile installs [Moralerspace](https://github.com/yuru7/moralerspace) and Moralerspace HW. Ensure the `Moralerspace Argon HW` font family is available before using `ghostty/config`. The configured font size is 14.
 
 ## Neovim
 
