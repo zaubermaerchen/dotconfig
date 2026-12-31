@@ -16,6 +16,7 @@
 !/zsh/
 !/.gitignore
 !/README.md
+!/Brewfile
 !/gh/.gitignore
 !/gh/config.yml
 !/ghostty/config

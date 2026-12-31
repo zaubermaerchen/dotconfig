@@ -1,5 +1,40 @@
 # dotconfig
 
+## Setup on macOS
+
+1. Install the Xcode Command Line Tools (`xcode-select --install`) and [Homebrew](https://brew.sh/). Follow Homebrew's instructions to initialize its PATH in the current shell.
+2. Clone this repository into `~/.config`:
+
+   ```sh
+   git clone https://github.com/zaubermaerchen/dotconfig.git "$HOME/.config"
+   ```
+
+   If that directory already contains files, back them up and reconcile them with the repository first; do not overwrite or delete existing configuration.
+3. Install the packages:
+
+   ```sh
+   brew bundle --file="$HOME/.config/Brewfile"
+   ```
+
+   The Brewfile includes personal CLI tools and applications as well as configuration dependencies. Review third-party taps and trust declarations before running it. Do not use bundle cleanup to remove unrelated packages.
+4. Create `~/.zshenv` with the following contents, or integrate them into the existing file without overwriting unrelated settings:
+
+   ```zsh
+   export ZDOTDIR="$HOME/.config/zsh"
+   source "$ZDOTDIR/.zshenv"
+   ```
+5. Initialize the managed tools from a new Zsh session:
+
+   ```sh
+   mise install
+   sheldon lock
+   ```
+
+   Review the mise configuration before trusting it if prompted. Restart the shell after installation.
+6. Install the Ghostty font as described below, and configure authentication, SSH keys and machine-local overrides separately.
+
+The Brewfile is the source of truth for Homebrew package and trust declarations; generated Homebrew state is not tracked. Language runtimes are managed by mise, not Homebrew Bundle. No bootstrap script is required.
+
 ## Ghostty
 
 Install [Moralerspace](https://github.com/yuru7/moralerspace) and ensure the `Moralerspace Argon HW` font family is available before using `ghostty/config`. The configured font size is 14.
