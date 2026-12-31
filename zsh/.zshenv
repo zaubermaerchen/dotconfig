@@ -3,7 +3,17 @@ export XDG_CACHE_HOME="$HOME/.cache"
 export XDG_DATA_HOME="$HOME/.local/share"
 export XDG_STATE_HOME="$HOME/.local/state"
 
-export EDITOR=vim
+if (( $+commands[nvim] )); then
+    export EDITOR=nvim
+elif [[ -n "$HOMEBREW_PREFIX" && -x "$HOMEBREW_PREFIX/bin/nvim" ]]; then
+    export EDITOR="$HOMEBREW_PREFIX/bin/nvim"
+elif [[ -x /opt/homebrew/bin/nvim ]]; then
+    export EDITOR=/opt/homebrew/bin/nvim
+elif [[ -x /usr/local/bin/nvim ]]; then
+    export EDITOR=/usr/local/bin/nvim
+else
+    export EDITOR=vim
+fi
 
 export HISTFILE="$XDG_CONFIG_HOME/zsh/.zsh_history"
 export HISTSIZE=100000

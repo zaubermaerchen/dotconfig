@@ -3,6 +3,7 @@ local opt = vim.opt
 opt.fileencoding = "utf-8"
 opt.backup = false
 opt.swapfile = false
+opt.undofile = true
 opt.autoread = true
 opt.hidden = true
 opt.number = true
