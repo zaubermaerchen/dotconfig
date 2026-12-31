@@ -5,6 +5,12 @@ export XDG_STATE_HOME="$HOME/.local/state"
 
 if (( $+commands[nvim] )); then
     export EDITOR=nvim
+elif [[ -n "$HOMEBREW_PREFIX" && -x "$HOMEBREW_PREFIX/bin/nvim" ]]; then
+    export EDITOR="$HOMEBREW_PREFIX/bin/nvim"
+elif [[ -x /opt/homebrew/bin/nvim ]]; then
+    export EDITOR=/opt/homebrew/bin/nvim
+elif [[ -x /usr/local/bin/nvim ]]; then
+    export EDITOR=/usr/local/bin/nvim
 else
     export EDITOR=vim
 fi
